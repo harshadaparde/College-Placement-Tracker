@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../CSS/header.css">
+    <link rel="stylesheet" href="../CSS/index.css">
+    <style>
+        #studentform {
+    max-width: 600px;
+    margin: 50px auto;
+    background: #ffffff; /* bright theme */
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+}
+
+
+#studentForm h2 {
+    text-align: center;
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 30px;
+    color: #0a1f44; /* navy accent */
+}
+
+#studentForm {
+    display: grid;
+    gap: 20px;
+}
+
+
+#studentForm input,
+#studentForm select {
+    height: 50px;
+    padding: 0 16px;
+    border-radius: 12px;
+    border: 1.5px solid #ccc;
+    background: #f9f9f9;
+    color: #333;
+    font-size: 15px;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+#studentForm input:focus,
+#studentForm select:focus {
+    border-color: #0a1f44;
+    box-shadow: 0 0 10px rgba(10, 31, 68, 0.2);
+    background: #fff;
+}
+
+
+#studentForm input::placeholder {
+    color: #888;
+}
+
+
+#studentForm input[type="file"] {
+    padding: 8px 12px;
+    border-radius: 10px;
+    background: #f9f9f9;
+}
+
+
+#studentForm button {
+    padding: 14px;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #fff;
+    background: linear-gradient(135deg, #0a1f44, #132f63);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+
+#studentForm button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(10, 31, 68, 0.25);
+}
+    </style>
+
+  
+</head>
+<body>
+        <header id="header">
+        <h1>Placement Tracker 🎓</h1>
+        <input type="search" placeholder="Search Here....">
+        <nav id="navlinks">
+            <a href="index.html">Home</a>
+            <a href="colleges.html">Colleges</a>
+            <a href="student.html">Student</a>
+            <a href="companies.html">Companies</a>
+            <a href="jobroles.html">Job Roles</a>
+        </nav>
+    </header>
+     <div id="btn-placement-status">
+
+        
+        <button id="newStudent">ADD New Students</button>
+        <button id="AddCollege">ADD COLLEGES</button>
+        <button id="AddCom">ADD COMPANIES</button>
+        <button id="Addroles">ADD JOB ROLES</button>
+        <button id="Allstd">All</button>
+        <button id="placedStudents">Placed Student</button>
+        <button id="UnplacedStudents">Not Placed Student</button>
+        <!-- <button>Add Students</button> -->
+    </div>
+    <div id="studentform">
+           <form id="studentForm">
+        <input type="text" placeholder="Enter Student Name" id="stdname"/>
+         <select id="studentgender">
+            <option>MALE</option>
+            <option>Female</option>
+         </select>
+         <br>
+         <br>
+         <input type="date" id="dob">
+         <input type="file" id="profileimg">
+         <br>
+         <br>
+         <input type="text" placeholder="Enter college id" id="collegeId">
+         <input type="text" placeholder="Enter Department" id="department">
+         <br>
+         <br>
+          <input type="text" placeholder="Enter Degree" id="degree">
+          <input type="number" placeholder="Enter Graduation year" id="graduation">
+          <br>
+          <br>
+          <input type="number" placeholder="Enter CGPA" id="CGPA">
+          <input type="number" placeholder="Enter backlogs" id="backlogs">
+          <br>
+          <br>
+          <input type="text" placeholder="Enter programming languages" id="programming">
+          <input type="text" placeholder="Enter databases" id="database">
+          <br>
+          <br>
+          <input type="text" placeholder="Enter tools" id="tools">
+          <br>
+          <select id="placementstatus">
+            <option>Placed</option>
+            <option>Not Placed</option>
+          </select>
+          <button id="btn">Submit</button>
+
+    </form>
+    </div>
+    <footer class="footer">
+  <div class="footer-top">
+    <h2>Placement Tracker</h2>
+    <p>Track students, colleges, companies, and job roles in one place.</p>
+  </div>
+
+  <div class="footer-links">
+    <div class="col">
+      <h3>Navigation</h3>
+      <a href="index.html">Home</a>
+      <a href="colleges.html">Colleges</a>
+      <a href="student.html">Student</a>
+      <a href="companies.html">Companies</a>
+      <a href="jobroles.html">Job Roles</a>
+    </div>
+
+    <div class="col">
+      <h3>Support</h3>
+      <a href="#">Help Center</a>
+      <a href="#">Contact</a>
+      <a href="#">FAQ</a>
+    </div>
+
+    <div class="col">
+      <h3>Contact</h3>
+      <p>Email: support@placementtracker.com</p>
+      <p>Phone: +91-8788955279</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Placement Tracker. All rights reserved.</p>
+  </div>
+</footer>
+
+ 
+
+
+    
+</body>
+<script src="../JS/api.js"></script>
+<script src="../JS/students.js"></script>
+<script src="../JS/addstudent.js"></script>
+
+</html>

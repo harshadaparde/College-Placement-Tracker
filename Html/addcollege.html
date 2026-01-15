@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../CSS/header.css">
+    <link rel="stylesheet" href="../CSS/index.css">
+    <style>
+     
+#college-form {
+    max-width: 760px;
+    margin: 60px auto;
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 40px 45px;
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.1);
+    position: sticky;
+}
+
+#college-form::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 6px;
+    width: 100%;
+    background: linear-gradient(90deg, #0a1f44, #1f4fa3);
+    border-radius: 20px 20px 0 0;
+}
+
+#college-form h2 {
+    text-align: center;
+    font-size: 28px;
+    font-weight: 700;
+    color: #0a1f44;
+    margin-bottom: 35px;
+    letter-spacing: 0.5px;
+}
+
+
+#collegeForm {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+}
+
+
+#collegeForm input,
+#collegeForm select {
+    height: 52px;
+    padding: 0 18px;
+    border-radius: 14px;
+    border: 1.6px solid #d5dbea;
+    font-size: 14.5px;
+    background: #f8faff;
+    color: #1f2937;
+    transition: all 0.3s ease;
+}
+
+
+#collegeForm input::placeholder {
+    color: #9aa4b2;
+    font-size: 13px;
+}
+
+
+#collegeForm input:focus,
+#collegeForm select:focus {
+    outline: none;
+    border-color: #1f4fa3;
+    background: #ffffff;
+    box-shadow: 0 0 0 4px rgba(31, 79, 163, 0.15);
+}
+
+
+#collegeForm input[id="departments"],
+#collegeForm input[id="total_students"],
+#collegeForm button {
+    grid-column: span 2;
+}
+
+
+#collegeForm button {
+    margin-top: 20px;
+    height: 56px;
+    background: linear-gradient(135deg, #0a1f44, #1f4fa3);
+    color: #ffffff;
+    font-size: 17px;
+    font-weight: 600;
+    border: none;
+    border-radius: 16px;
+    cursor: pointer;
+    transition: all 0.35s ease;
+}
+
+
+#collegeForm button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 18px 40px rgba(31, 79, 163, 0.35);
+}
+
+
+#collegeForm button:active {
+    transform: scale(0.98);
+}
+
+
+@media (max-width: 700px) {
+    #college-form {
+        padding: 30px 25px;
+    }
+
+    #collegeForm {
+        grid-template-columns: 1fr;
+    }
+
+    #collegeForm button {
+        grid-column: span 1;
+    }
+}
+
+        
+    </style>
+</head>
+<body>
+       <header id="header">
+        <h1>Placement Tracker 🎓</h1>
+        <input type="search" placeholder="Search Here....">
+        <nav id="navlinks">
+            <a href="index.html">Home</a>
+            <a href="colleges.html">Colleges</a>
+            <a href="student.html">Student</a>
+            <a href="companies.html">Companies</a>
+            <a href="jobroles.html">Job Roles</a>
+        </nav>
+    </header>
+
+     <div id="btn-placement-status">
+
+      
+        <button id="newStudent">ADD New Students</button>
+        <button id="AddCollege">ADD COLLEGES</button>
+        <button id="AddCom">ADD COMPANIES</button>
+        <button id="Addroles">ADD JOB ROLES</button>
+        <button id="Allstd">All</button>
+        <button id="placedStudents">Placed Student</button>
+        <button id="UnplacedStudents">Not Placed Student</button>
+        <!-- <button>Add Students</button> -->
+    </div>
+    <div id="college-form">
+  <form id="collegeForm">
+    <h2>Add College</h2>
+
+    <input type="text" id="clgid" placeholder="College ID" required />
+    <input type="text" id="college_name" placeholder="College Name" required />
+
+    <select id="college_type">
+      <option>Government</option>
+      <option>Private</option>
+      <option>Autonomous</option>
+    </select>
+
+    <input type="text" id="affiliated_to" placeholder="Affiliated To" />
+    <input type="number" id="established_year" placeholder="Established Year" />
+
+    <input type="text" id="city" placeholder="City" />
+    <input type="text" id="state" placeholder="State" />
+    <input type="text" id="country" placeholder="Country" />
+    <input type="number" id="pincode" placeholder="Pincode" />
+
+    <input type="text" id="departments" placeholder="Departments (comma separated)" />
+    <input type="number" id="total_students" placeholder="Total Students" />
+
+    <button type="submit">Add College</button>
+  </form>
+</div>
+
+<footer class="footer">
+  <div class="footer-top">
+    <h2>Placement Tracker</h2>
+    <p>Track students, colleges, companies, and job roles in one place.</p>
+  </div>
+
+  <div class="footer-links">
+    <div class="col">
+      <h3>Navigation</h3>
+      <a href="index.html">Home</a>
+      <a href="colleges.html">Colleges</a>
+      <a href="student.html">Student</a>
+      <a href="companies.html">Companies</a>
+      <a href="jobroles.html">Job Roles</a>
+    </div>
+
+    <div class="col">
+      <h3>Support</h3>
+      <a href="#">Help Center</a>
+      <a href="#">Contact</a>
+      <a href="#">FAQ</a>
+    </div>
+
+    <div class="col">
+      <h3>Contact</h3>
+      <p>Email: support@placementtracker.com</p>
+      <p>Phone: +91-8788955279</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Placement Tracker. All rights reserved.</p>
+  </div>
+</footer>
+
+    
+</body>
+<script src="../JS/api.js"></script>
+<script src="../JS/students.js"></script>
+
+<script src="../JS/addcollege.js"></script>
+
+</html>

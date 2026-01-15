@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../CSS/header.css">
+    <link rel="stylesheet" href="../CSS/index.css">
+    <style>
+       
+#job-roles-con {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 22px;
+    padding: 22px;
+    background: #f8fafc;
+}
+
+
+#role {
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 18px 20px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    border: 1px solid #e5e7eb;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    position: relative;
+}
+
+
+#role:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.15);
+}
+
+
+#role h4 {
+    font-size: 13px;
+    font-weight: 700;
+    color: #6b7280;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+}
+
+#role h3 {
+    font-size: 20px;
+    font-weight: 800;
+    color: #111827;
+}
+
+
+#role::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 5px;
+    background: linear-gradient(180deg, #0f172a, #1e293b);
+    border-radius: 14px 0 0 14px;
+}
+
+
+@media (max-width: 600px) {
+    #job-roles-con {
+        grid-template-columns: 1fr;
+    }
+}
+
+    </style>
+</head>
+<body>
+     <header id="header">
+        <h1>Placement Tracker 🎓</h1>
+
+        <input type="search" placeholder="Search Here.....">
+        <nav id="navlinks">
+            <a href="index.html">Home</a>
+            <a href="colleges.html">Colleges</a>
+            <a href="student.html">Student</a>
+            <a href="companies.html">Companies</a>
+            <a href="jobroles.html">Job Roles</a>
+
+            
+
+        </nav>
+        </header>
+         <div id="btn-placement-status">
+
+        
+        <button id="newStudent">ADD New Students</button>
+        <button id="AddCollege">ADD COLLEGES</button>
+        <button id="AddCom">ADD COMPANIES</button>
+        <button id="Addroles">ADD JOB ROLES</button>
+        <button id="Allstd">All</button>
+        <button id="placedStudents">Placed Student</button>
+        <button id="UnplacedStudents">Not Placed Student</button>
+       
+    </div>
+        <section id="job-roles-con"></section>
+        <footer class="footer">
+  <div class="footer-top">
+    <h2>Placement Tracker</h2>
+    <p>Track students, colleges, companies, and job roles in one place.</p>
+  </div>
+
+  <div class="footer-links">
+    <div class="col">
+      <h3>Navigation</h3>
+      <a href="index.html">Home</a>
+      <a href="colleges.html">Colleges</a>
+      <a href="student.html">Student</a>
+      <a href="companies.html">Companies</a>
+      <a href="jobroles.html">Job Roles</a>
+    </div>
+
+    <div class="col">
+      <h3>Support</h3>
+      <a href="#">Help Center</a>
+      <a href="#">Contact</a>
+      <a href="#">FAQ</a>
+    </div>
+
+    <div class="col">
+      <h3>Contact</h3>
+      <p>Email: support@placementtracker.com</p>
+      <p>Phone: +91-8788955279</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Placement Tracker. All rights reserved.</p>
+  </div>
+</footer>
+
+    
+</body>
+<script src="../JS/api.js"></script>
+<script src="../JS/jobroles.js"></script>
+<script src="../JS/students.js"></script>
+</html>

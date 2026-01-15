@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../CSS/header.css">
+    <link rel="stylesheet" href="../CSS/index.css">
+    <style>
+      
+#colleges-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 24px;
+    padding: 40px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    background: #f0f4f8; /* soft background */
+}
+
+
+#college-con {
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 28px 20px;
+    box-shadow: 0 10px 28px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: center;
+    border-left: 6px solid #000000; /* black border accent */
+}
+
+
+#college-con:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 36px rgba(0,0,0,0.12);
+}
+
+
+#college-con h4:first-of-type {
+    font-size: 14px;
+    font-weight: 600;
+    color: #636e72;
+    margin-bottom: 6px;
+}
+
+#college-con h3 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #098d73; /* deep teal for college name */
+    margin-bottom: 6px;
+}
+
+#college-con h2 {
+    font-size: 14px;
+    font-weight: 500;
+    color: #2d3436;
+    margin-bottom: 6px;
+}
+
+#college-con h5 {
+    font-size: 13px;
+    font-weight: 500;
+    color: #b2bec3;
+    margin-bottom: 8px;
+}
+
+
+#college-con h4:last-of-type {
+    font-size: 14px;
+    font-weight: 600;
+    color: #6c5ce7; 
+    margin-bottom: 6px;
+}
+
+@media(max-width: 768px){
+    #colleges-container {
+        grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    }
+}
+
+    </style>
+ 
+</head>
+<body>
+     <header id="header">
+        <h1>Placement Tracker 🎓</h1>
+
+        <input type="search" placeholder="Search Here.....">
+        <nav id="navlinks">
+            <a href="index.html">Home</a>
+            <a href="colleges.html">Colleges</a>
+            <a href="student.html">Student</a>
+            <a href="companies.html">Companies</a>
+            <a href="jobroles.html">Job Roles</a>
+
+            
+
+        </nav>
+        </header>
+         <div id="btn-placement-status">
+
+     
+        <button id="newStudent">ADD New Students</button>
+        <button id="AddCollege">ADD COLLEGES</button>
+        <button id="AddCom">ADD COMPANIES</button>
+        <button id="Addroles">ADD JOB ROLES</button>
+        <button id="Allstd">All</button>
+        <button id="placedStudents">Placed Student</button>
+        <button id="UnplacedStudents">Not Placed Student</button>
+        
+    </div>
+        <section id="colleges-container"></section>
+        <footer class="footer">
+  <div class="footer-top">
+    <h2>Placement Tracker</h2>
+    <p>Track students, colleges, companies, and job roles in one place.</p>
+  </div>
+
+  <div class="footer-links">
+    <div class="col">
+      <h3>Navigation</h3>
+      <a href="index.html">Home</a>
+      <a href="colleges.html">Colleges</a>
+      <a href="student.html">Student</a>
+      <a href="companies.html">Companies</a>
+      <a href="jobroles.html">Job Roles</a>
+    </div>
+
+    <div class="col">
+      <h3>Support</h3>
+      <a href="#">Help Center</a>
+      <a href="#">Contact</a>
+      <a href="#">FAQ</a>
+    </div>
+
+    <div class="col">
+      <h3>Contact</h3>
+      <p>Email: support@placementtracker.com</p>
+      <p>Phone: +91-8788955279</p>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Placement Tracker. All rights reserved.</p>
+  </div>
+</footer>
+
+    
+</body>
+<script src="../JS/api.js"></script>
+<script src="../JS/colleges.js"></script>
+<script src="../JS/students.js"></script>
+</html>
