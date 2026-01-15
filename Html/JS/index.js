@@ -8,11 +8,11 @@ let index=async()=>{
     let companiesbox=document.getElementById("companies")
     let collegesbox=document.getElementById("colleges")
     let jobbox=document.getElementById("jobs")
-    studentsbox.innerHTML=`<h1>Total Students ${students.length}`
+    // studentsbox.innerHTML=`<h1>Total Students ${students.length}`
    
-    companiesbox.innerHTML=`<h1>Total Companies ${companies.length}`
-    collegesbox.innerHTML=`<h1>Total Colleges ${colleges.length}`
-    jobbox.innerHTML=`<h1>Total Jobroles ${jobroles.length}`
+    // companiesbox.innerHTML=`<h1>Total Companies ${companies.length}`
+    // collegesbox.innerHTML=`<h1>Total Colleges ${colleges.length}`
+    // jobbox.innerHTML=`<h1>Total Jobroles ${jobroles.length}`
 
 
     
