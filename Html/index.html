@@ -6,6 +6,22 @@
     <title>Document</title>
     <link rel="stylesheet" href="./CSS/header.css">
     <link rel="stylesheet" href="./CSS/index.css">
+    <style>
+      .home-slider {
+    animation:
+        slideFadeIn 1.2s ease forwards,
+        slideFadeOut 1s ease forwards 5s;
+}
+
+@keyframes slideFadeOut {
+    to {
+        opacity: 0;
+        transform: translateY(-40px);
+        pointer-events: none;
+    }
+}
+
+    </style>
 </head>
 <body>
     <header id="header">
@@ -24,7 +40,7 @@
         </nav>
         
         </header>
-         <div id="btn-placement-status">
+         <div id="btn-placement-status" class="home-slider">
 
        
         <button id="newStudent">ADD New Students</button>
